@@ -1,0 +1,16 @@
+# pachete Node (se refac cu: npm install)
+node_modules/
+
+# date secrete: parole, conectare la baza de date
+.env
+
+# foldere create automat de server
+/temp/
+/logs/
+/backup/
+/fisiere_uploadate/
+
+# fisiere temporare Office / Windows
+~$*
+.~lock.*#
+Thumbs.db
