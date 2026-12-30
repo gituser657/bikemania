@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ro">
+    <head>
+        <!-- Etapa 1, task 2, tag-uri meta -->
+        <meta charset="UTF-8">
+        <meta name="author" content="C.N.">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="BikeMania, magazinul tau de biciclete si accesorii. Sosea, Gravel, MTB? Le gasesti aici!">
+        <meta name="keywords" content="biciclete, bikeshop, ciclism, cursiere, gravel, mountain-bike, outdoor">
+        <title>BikeMania - magazin online de biciclete</title>
+        <!-- End task 2 -->
+        <!-- Task 4, favicon-->
+        <link rel="icon" type="image/png" href="./resurse/ico/favicon-96x96.png" sizes="96x96">
+        <link rel="icon" type="image/svg+xml" href="./resurse/ico/favicon.svg" >
+        <link rel="shortcut icon" href="./resurse/ico/favicon.ico" >
+        <link rel="apple-touch-icon" sizes="180x180" href="./resurse/ico/apple-touch-icon.png" >
+        <link rel="manifest" href="./resurse/ico/site.webmanifest" >
+        <meta name="msapplication-TileColor" content="#1F6F4A">
+        <!-- End Task 4, favicon-->
+    </head>
+    <body>
+        <header>
+            <h1>BikeMania</h1>
+            <!-- Etapa 1, task 8, sectiune navigare -->
+            <nav>
+                <ul class="meniu">
+                    <li>
+                        <div><a href="index.html">Acasa</a></div><!--sectiunea Acasa cu subemniu-->
+                        <ul>
+                            <li><a href="#prezentare">Prezentare</a></li>
+                            <li><a href="#evenimente">Evenimente</a></li>
+                            <li><a href="#oferte">Oferte</a></li>
+                            <li><a href="#intrebari">Intrebari</a></li>
+                        </ul>
+                    </li><!--end submeniu-->
+                    <li><a href="biciclete.html">Biciclete</a></li>
+                    <li><a href="accesorii.html">Accesorii</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Despre noi / Contact</a></li>
+                </ul>
+            </nav><!--End implementare task 8-->
+            <!-- Etapa 1, task 3, cuvinte cheie in text -->
+            <p>
+                BikeMania - <b>bikeshop</b> online pentru pasionații de <b>ciclism</b>
+                și <b>outdoor</b>. Găsești aici <b>biciclete</b> pentru orice drum:
+                <b>cursiere</b> pentru șosea, modele <b>gravel</b> pentru drumuri mixte
+                și <b>mountain-bike</b> pentru traseele de munte.
+            </p>
+        </header>
+        <main>
+            <!--Etapa 1, task 6, tag-uri section-->
+            <section id="prezentare"><!--sectiune prezentare-->
+                <hgroup><!--Etapa 1, task 7 headere grupate-->
+                <h2>Bun venit!</h2>
+                <p>Multumim de vizita si spor la pedalat!</p>
+                </hgroup><!--end task 7-->
+                <!--Etapa 1, task 9 cu blockquote-->
+                <blockquote lang="en" cite="https://www.bikeradar.com/features/inspirational-cycling-quotes">
+                    <p>“Give a man a fish and feed him for a day. <br> <!--br= new line in paragraf-->
+                    Teach a man to fish and feed him for a lifetime.<br> 
+                    Teach a man to cycle and he will realise fishing is stupid and boring.” - Desmond Tutu</p>
+                </blockquote>
+                <!--end task 9-->
+                <!--Etapa 1, task 13, a) link catre pagina externa-->
+                <p>Sursa: <a href="https://www.bikeradar.com/features/inspirational-cycling-quotes" target="_blank">BikeRadar</a></p>
+                <!--Etapa 1, task 11, imagine cu descriere figure / picture / figcaption-->
+                <figure>
+                    <picture>
+                        <source srcset="./resurse/imagini/bicicleta-mobil.jpg" media="(max-width:500px)">
+                        <source srcset="./resurse/imagini/bicicleta-tableta.jpg" media="(max-width:1000px)">
+                        <img src="./resurse/imagini/bicicleta-mare.jpg" alt="Bicicleta cu roti portocalii" title="Bicicleta de oras">
+                    </picture>
+                    <figcaption>O bicicleta usoara pentru oras.</figcaption>
+                </figure>
+                <!--end task 11-->
+            </section><!-- end prezentare-->
+            <section id="evenimente"><!--sectiune evenimente-->
+                <h2>Evenimentele noastre</h2>
+                <!--Etapa 1, task 10, lista evenimente, cu tag-ul time-->
+                <ul>
+                    <li>
+                        <time datetime="2027-03-20T10:00">20 martie 2027, ora 10:00</time>,
+                        <b>Tură gravel de primăvară</b> - traseu outdoor de 40 km, pentru începători.
+                    </li>
+                    <li>
+                        <time datetime="2027-04-17T12:00">17 aprilie 2027, ora 12:00</time>,
+                        <b>Atelier de întreținere</b> - înveți să cureți lanțul și să reglezi frânele.
+                    </li>
+                    <li>
+                        <time datetime="2027-05-16T09:30">16 mai 2027, ora 9:30</time>,
+                        <b>Test mountain-bike</b> - încerci gratuit modelele noi pe traseu.
+                    </li>
+                    <li>
+                        <time datetime="2027-05-23T08:30">23 mai 2027, ora 8:30</time>,
+                        <b>Cursa copiilor</b> - prima competitie a celor mici.
+                    </li>
+                    <li>
+                        <time datetime="2027-06-06T08:00">6 iunie 2027, ora 8:00</time>,
+                        <b>Tura de cursiere</b> - traseu de 100 km pe plat in jurul Bucurestiului.
+                    </li>
+                </ul>
+            <!--end implementare task 10-->
+            <!--Etapa 1, task 15, tabel evenimente-->
+                <table>
+                    <caption>Evenimente BikeMania 2027: locații și taxe</caption>
+                    <thead>
+                        <tr>
+                            <th>Lună</th>
+                            <th>Eveniment</th>
+                            <th>Locație</th>
+                            <th>Taxă</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Martie</td>
+                            <td>Tură gravel de primăvară</td>
+                            <td>Pădurea Băneasa</td>
+                            <td>50 lei</td>
+                        </tr>
+                        <tr>
+                            <td>Aprilie</td>
+                            <td>Atelier de întreținere</td>
+                            <td>Magazinul BikeMania</td>
+                            <td>gratuit</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2">Mai</td>
+                            <td>Test mountain-bike</td>
+                            <td>Pădurea Băneasa</td>
+                            <td>gratuit</td>
+                        </tr>
+                        <tr>
+                            <!-- fără celula "Mai": locul e ocupat de rowspan -->
+                            <td>Cursa copiilor</td>
+                            <td>Parcul Tineretului</td>
+                            <td>40 lei</td>
+                        </tr>
+                        <tr>
+                            <td>Iunie</td>
+                            <td>Tură cu cursiere</td>
+                            <td>Magazinul BikeMania</td>
+                            <td>80 lei</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">Total pentru toate cele 5 evenimente</td>
+                            <td>170 lei</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            <!--end implementare task 15-->
+            <!--Etapa 1, task 17, meter-->
+                <p>Locuri ocupate la Tura gravel:
+                    <meter min="0" max="50" low="15" high="40" optimum="50" value="45">45 din 50</meter> 45 din 50.</p>
+                <p>Locuri ocupate la Atelierul de întreținere:
+                    <meter min="0" max="20" low="6" high="15" optimum="20" value="4">4 din 20</meter> 4 din 20.</p>
+            <!--end task 17-->
+            </section><!--end sectiune evenimente-->
+            <section id="oferte"><!--oferte--> 
+                <h2>Oferte</h2>
+                <article>
+                    <h3>Reduceri la biciclete gravel</h3>
+                    <p>Iti place aventura? Vrei sa mergi pe drumuri neumblate de altii? Atunci selectia noastra de <b>biciclete</b> de tip <b>gravel</b> aflata la reducere
+                    te invita la explorat. 
+                    </p>
+                    <!--Etapa 1, task 12, tag-uri speciale- <s> <ins> <i>(italic) -->
+                    <p>Prețuri reduse incepand de la: <s>4500 lei</s> <ins>3900 lei</ins>. Modelele sunt adecvate pentru <i lang="en">bikepacking</i> si 
+                    de asemenea au roți compatibile cu anvelope
+                    <i lang="en">tubeless</i>. 
+                    </p>
+                    <!--end task 12-->
+                    <!--Etapa 1, task 13, b) link extern catre un element cu id-->
+                    <p>Află mai multe despre tipurile de biciclete:
+                        <a href="https://en.wikipedia.org/wiki/List_of_bicycle_types#By_function">
+                        https://en.wikipedia.org<wbr>/wiki<wbr>/List_of_bicycle_types<wbr>#By_function
+                        </a>
+                    </p>
+                </article>
+                <!--Etapa 1, task 13, d) imagine-link catre varianta mare-->
+                <a href="./resurse/imagini/bicicleta-mare.jpg">
+                    <img src="./resurse/imagini/bicicleta-mobil.jpg" alt="Bicicletă cu roți portocalii, varianta mare">
+                </a>
+                <!--Etapa 1, task 13, e) link de descarcare, cu alt nume-->
+                <p>
+                    <a href="./resurse/imagini/bicicleta-mare.jpg" download="wallpaper-bikemania.jpg">Descarcă imaginea ca wallpaper
+                    </a>
+                </p>
+            </section><!--end sectiune oferte-->
+            <section id="intrebari"><!--sectiune intrebari-->
+                <h2>Intrebari</h2>
+                <!--Etapa 1, task 16, details si summary-->
+                <details>
+                    <summary>1. Ce mărime de bicicletă mi se potrivește?</summary>
+                    <p>Depinde de înălțimea ta. Scrie-ne și te ajutăm să alegi cadrul.</p>
+                </details>
+                <details>
+                    <summary>2. Care e diferența dintre gravel și mountain-bike?</summary>
+                    <p>Vino la noi si iti explicam cu mare drag. <br>
+                    Alternativ poti arunca o privire pe <a href="blog.html">blog-ul nostru</a> intr-un aritcol dedicat.</p>
+                </details>
+                <details>
+                    <summary>3. Livrați bicicletele la domiciliu?</summary>
+                    <p>Da, dar montajul si reglajele nu sunt incluse.</p>
+                </details>
+                <details>
+                    <summary>4. Cum îmi întrețin bicicleta iarna?</summary>
+                    <p>Vezi articolul dedicat din sectiunea Blog.</p>
+                </details>
+            <!--end task 16-->
+            </section><!--end sectiune intrebari-->
+            <!--End implementare task 6-->
+            <!--Etapa 1, task 14, implementare iFrame-->
+            <section id="curiozitati">
+                <h2>Curiozitati?</h2>
+                <p>
+                    Nu stiti ce tip de bicicleta vi se potriveste? <br>
+                    Cum sa intretineti transmisia? <br>
+                    Schimbatorul va face probleme? <br>
+                    Link-urile de mai jos va pot raspunde la intrebari. <i lang="en">Ride on!</i>
+                </p>
+            <div class="container-iframe">
+                <div class="tab-uri iframe">
+                    <a href="https://www.youtube-nocookie.com/embed/yZNt2Dq2phc?si=i1ah1kldiY_yUw_8" target="ifr-video">Cursiera sau Gravel?</a>
+                    <a href="https://www.youtube-nocookie.com/embed/Fa4mJmXZEjI?si=KW3tumUcfbBaiApb" target="ifr-video">Intretinere transmisie</a>
+                    <a href="https://www.youtube-nocookie.com/embed/f0TvzF8G4DI?si=FS7SFf3O_jmdd1Qt" target="ifr-video">Probleme schimbator pinioane</a>
+                </div>
+                <iframe name="ifr-video" width="560" height="315" src="https://www.youtube-nocookie.com/embed/yZNt2Dq2phc?si=i1ah1kldiY_yUw_8" title="Videoclipuri despre biciclete" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            </section>
+        <!--end task 14, iframe-->
+        </main>
+        <footer>
+            <!--Etapa 1, task 13, c) link catre inceputul paginii "#"-ul actioneaza asa-->
+            <a href="#">Mergi sus</a>
+            <!--Etapa 1, task 18, date de contact-->
+            <address>
+                Telefon: <a href="tel:+40700000000">0700 000 000</a><br>
+                E-mail: <a href="mailto:contact@bikemania.example">contact@bikemania.example</a><br>
+                Chat: <a href="https://wa.me/40700000000" target="_blank">Scrie-ne pe WhatsApp</a><br>
+                Adresă:
+                <a href="https://www.google.com/maps?q=Facultatea+de+Matematica+si+Informatica+Bucuresti" target="_blank">
+                    Strada Bicicliștilor nr. 10<br>
+                    Sector 1, București<br>
+                    România
+                </a>
+            </address>
+            <!--end task 18-->
+            <!--Etapa 1, task 19, copyright-->
+            <p>
+                <small>Copyright &copy; BikeMania. Pagină creată pe
+                <time datetime="2026-12-03">3 decembrie 2026</time>.</small>
+            </p>
+        </footer>
+    </body>
+</html>
