@@ -95,3 +95,27 @@ iframe{
     aspect-ratio:16/9;
 }
 
+/*Etapa 2, task 5stilizare tabel */
+table{ border-collapse:collapse; border:6px double var(--cl-border); }
+caption{ caption-side:bottom; }
+
+th, td{
+    border:1px solid var(--cl-border);
+    transition:background-color 0.75s, color 0.75s, border-width 0.75s;
+    padding:0.3rem;
+}
+
+/* culori alternate pe coloane */
+th:nth-child(even), td:nth-child(even){ color:var(--cl-principala); }
+th:nth-child(odd), td:nth-child(odd){ color:var(--cl-secundara); }
+
+/* randul "Cursa copiilor" are o celula in minus (rowspan), deci numaratoarea e decalata */
+tbody tr:nth-child(4) td:nth-child(odd){ color:var(--cl-principala); }
+tbody tr:nth-child(4) td:nth-child(even){ color:var(--cl-secundara); }
+
+/* cursorul pe rand */
+#evenimente tr:hover>*{
+    background-color:var(--cl-principala);
+    color:var(--cl-fundal);
+    border-width:5px;
+}

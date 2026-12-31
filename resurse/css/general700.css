@@ -24,3 +24,7 @@ body{
 
 /*Etapa 2, task design, e) elemente media */
 img, iframe{ width:100%; }
+
+/*Etapa 2, task 5 stilizare tabel */
+.container-tabel{ overflow-x:auto; }
+table{ min-width:700px; }
