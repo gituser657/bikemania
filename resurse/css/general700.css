@@ -12,3 +12,10 @@ html{ font-size:16px; }
     grid-template-columns: minmax(0,1fr);
     grid-template-areas:"mesaj" "imagine";
 }
+
+/*Etapa 2, task 3, a) spatiere stanga-dreapta */
+body{ 
+    --spatiere-pagina:0.5rem; 
+}
+
+/*Etapa 2, task 3, b) gap este deja pus la nivel de grid */

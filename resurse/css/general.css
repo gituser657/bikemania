@@ -20,7 +20,31 @@ body{
     color:var(--cl-text);
     margin:0;
     min-width:330px;
+
+    /*Etapa 2, task 3, a) spatiere stanga-dreapta */
+    --spatiere-pagina:5rem;
+    padding-left:var(--spatiere-pagina);
+    padding-right:var(--spatiere-pagina);
+
+    /*Etapa 2, task 3, c) izolarea zonelor */
+    header, footer, #grid-pagina>*{
+    border:1px solid var(--cl-border);
+    border-radius:1rem;
+    padding:1rem; /*Etapa 2, task 3, d) padding egal in toate zonele */
+    }
+    header, footer{
+    background-color:var(--cl-principala);
+    color:var(--cl-fundal);
+    }
+    header a, footer a{ color:var(--cl-fundal); 
+    }
 }
+#prezentare{ background-color:var(--cl-highlight); }
+#anunturi{ background-color:var(--cl-accent); }
+/*end Etapa 2, task 3, c) izolarea zonelor */
+
+
+/*Etapa 2, task 3, b) gap este deja pus la nivel de grid */
 
 /*Etapa 2, task 2, layout responsive*/
 
@@ -55,3 +79,4 @@ body{
 #diverse{ grid-area:z8;}
 
 img, iframe{ max-width:100%; }
+
