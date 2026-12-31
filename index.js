@@ -77,6 +77,11 @@ app.get(["/", "/index", "/home"], function(req, res){
 
 //Etapa 4, task 10 - functie render pentru pagini inexistente
 app.get("/*pagina", function(req, res){
+    //Etapa 4, task 17 - pagina forbidden 
+    if (req.url.startsWith("/resurse/") && path.extname(req.url) == ""){
+        afisareEroare(res, 403);
+        return;
+    }
     try{
         res.render("pagini" + req.url, function(eroare, rezultatRandare){
             if (eroare){
