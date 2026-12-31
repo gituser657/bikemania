@@ -1,0 +1,33 @@
+{
+  "name": "magazin_biciclete",
+  "version": "1.0.0",
+  "description": "BikeMania, magazinul tau de biciclete si accesorii.",
+  "keywords": [
+    "biciclete",
+    "bikeshop",
+    "ciclism",
+    "cursiere",
+    "gravel",
+    "mountain-bike",
+    "outdoor"
+  ],
+  "homepage": "https://github.com/gituser657/bikemania#readme",
+  "bugs": {
+    "url": "https://github.com/gituser657/bikemania/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gituser657/bikemania.git"
+  },
+  "license": "ISC",
+  "author": "C.N.",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "express": "^5.3.0"
+  }
+}
