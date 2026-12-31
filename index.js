@@ -37,6 +37,16 @@ initErori();
 
 // end task 13
 
+//Etapa 4, task 20 - vector foldere
+const vect_foldere = ["temp", "logs", "backup", "fisiere_uploadate"];
+for (let folder of vect_foldere){
+    const caleFolder = path.join(__dirname, folder);
+    if (!fs.existsSync(caleFolder)){
+        fs.mkdirSync(caleFolder);
+    }
+}
+
+
 //Etapa 4, task 14 - functie afisareEroare() 
 function afisareEroare(res, identificator, titlu, text, imagine){
     let eroare = obGlobal.obErori.info_erori.find(function(elem){
@@ -93,7 +103,8 @@ app.get("/*pagina", function(req, res){
         return;
     }
     try{
-        res.render("pagini" + req.url, function(eroare, rezultatRandare){
+        //Etapa 4 task 20 - vector foldere
+        res.render(path.join("pagini", req.url), function(eroare,rezultatRandare){
             if (eroare){
                 if (eroare.message.startsWith("Failed to lookup view")){
                     afisareEroare(res, 404);
