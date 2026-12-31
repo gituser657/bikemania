@@ -1,0 +1,31 @@
+{
+    "cale_baza": "/resurse/imagini/erori",
+    "eroare_default": {
+        "titlu": "Eroare",
+        "text": "A aparut o eroare. Incearca din nou mai tarziu.",
+        "imagine": "default.png"
+    },
+    "info_erori": [
+        {
+            "identificator": 400,
+            "status": true,
+            "titlu": "400 - Cerere gresita",
+            "text": "Serverul nu poate raspunde la aceasta cerere.",
+            "imagine": "400.png"
+        },
+        {
+            "identificator": 403,
+            "status": true,
+            "titlu": "403 - Acces interzis",
+            "text": "Nu ai voie sa vezi continutul acestui folder.",
+            "imagine": "403.png"
+        },
+        {
+            "identificator": 404,
+            "status": true,
+            "titlu": "404 - Pagina inexistenta",
+            "text": "Pagina cautata nu exista.",
+            "imagine": "404.png"
+        }
+    ]
+}
