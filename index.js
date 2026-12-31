@@ -68,6 +68,11 @@ app.get(["/", "/index", "/home"], function(req, res){
 });
 //end task 8
 
+//Etapa 4, trak 19 - favicon
+app.get("/favicon.ico", function(req, res){
+    res.sendFile(path.join(__dirname, "resurse/ico/favicon.ico"));
+});
+
 //Etapa 4, task 9 -- app.get() general 
 /* app.get("/*pagina", function(req, res){
     res.render("pagini" + req.url);
