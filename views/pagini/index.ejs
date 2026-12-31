@@ -1,99 +1,19 @@
 <!DOCTYPE html>
 <html lang="ro">
     <head>
-        <!-- Etapa 1, task 2, tag-uri meta -->
-        <meta charset="UTF-8">
-        <meta name="author" content="C.N.">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!--Etapa 4, task 5 - fragementare head, header, footer ejs -->
+        <!-- include head.ejs-->
+        <%- include("../fragmente/head.ejs") %>
         <meta name="description" content="BikeMania, magazinul tau de biciclete si accesorii. Sosea, Gravel, MTB? Le gasesti aici!">
         <meta name="keywords" content="biciclete, bikeshop, ciclism, cursiere, gravel, mountain-bike, outdoor">
         <title>BikeMania - magazin online de biciclete</title>
         <!-- End task 2 -->
         <!-- Task 4, favicon-->
-        <link rel="icon" type="image/png" href="./resurse/ico/favicon-96x96.png" sizes="96x96">
-        <link rel="icon" type="image/svg+xml" href="./resurse/ico/favicon.svg" >
-        <link rel="shortcut icon" href="./resurse/ico/favicon.ico" >
-        <link rel="apple-touch-icon" sizes="180x180" href="./resurse/ico/apple-touch-icon.png" >
-        <link rel="manifest" href="./resurse/ico/site.webmanifest" >
-        <meta name="msapplication-TileColor" content="#1F6F4A">
-        <!-- End Task 4, favicon-->
-        
-        <!--Etapa 2, link-uire CSS-uri-->
-        <link rel="stylesheet" href="./resurse/css/general.css">
-        <link rel="stylesheet" href="./resurse/css/general1000.css" media="screen and (max-width:1000px)">
-        <link rel="stylesheet" href="./resurse/css/general700.css" media="screen and (max-width:700px)">
-
-        <!--Etapa 3, task 1, meniu-->
-        <link rel="stylesheet" href="./resurse/css/nav.css">
-
-        <!--Etapa 3, task 2, stil printare-->
-        <link rel="stylesheet" href="./resurse/css/print.css" media="print">
-
-        <!--Etapa 2, task 3, font extern si Font Awesome-->
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
     </head>
     <body>
-        <header>
-            <!-- Etapa 2, task 3, static -->
-            <h1><span class="fas fa-bicycle"></span> BikeMania</h1>
-            <!--Etapa 1, task 8, sectiune navigare -->
-            <!-- eliminare sectiune veche din etapa 1, task 8
-            <nav>
-                <ul class="meniu">
-                    <li>
-                        <div><a href="index.html">Acasa</a></div><sectiunea Acasa cu subemniu
-                        <ul>
-                            <li><a href="#prezentare">Prezentare</a></li>
-                            <li><a href="#evenimente">Evenimente</a></li>
-                            <li><a href="#oferte">Oferte</a></li>
-                            <li><a href="#intrebari">Intrebari</a></li>
-                        </ul>
-                    </li><!end submeniu-
-                    <li><a href="biciclete.html">Biciclete</a></li>
-                    <li><a href="accesorii.html">Accesorii</a></li>
-                    <li><a href="blog.html">Blog</a></li>
-                    <li><a href="contact.html">Despre noi / Contact</a></li>
-                </ul>
-            </nav>
-            -->
-            <!--End implementare task 8-->
-            <!--Etapa 3, task 1, rescriere meniu la nivel html-->
-            <nav>
-                <label id="hamburger" for="ch-menu"><span class="fas fa-bars"></span></label>
-                <input type="checkbox" id="ch-menu">
-                <ul class="meniu">
-                    <li id="acasa">
-                        <a href="index.html"><span class="fas fa-house"></span> <span class="text-optiune">Acasa</span></a>
-                        <ul>
-                            <li><a href="index.html#prezentare">Prezentare</a></li>
-                            <li><a href="index.html#evenimente">Evenimente</a></li>
-                            <li><a href="index.html#oferte">Oferte</a></li>
-                            <li><a href="index.html#intrebari">Intrebari</a></li>
-                        </ul>
-                    </li>
-                    <li>
-                        <div><span class="fas fa-store"></span> <span class="text-optiune">Produse</span></div>
-                        <ul>
-                            <li><a href="biciclete.html">Biciclete</a></li>
-                            <li><a href="accesorii.html">Accesorii</a></li>
-                        </ul>
-                    </li>
-                    <li><a href="blog.html"><span class="fas fa-newspaper"></span> <span class="text-optiune">Blog</span></a></li>
-                    <li><a href="contact.html"><span class="fas fa-envelope"></span> <span class="text-optiune">Despre noi / Contact</span></a></li>
-                </ul>
-            </nav>
-            <!-- end etapa 3, task 1 -->
-            <!-- Etapa 1, task 3, cuvinte cheie in text -->
-            <p>
-                BikeMania - <b>bikeshop</b> online pentru pasionații de <b>ciclism</b>
-                și <b>outdoor</b>. Găsești aici <b>biciclete</b> pentru orice drum:
-                <b>cursiere</b> pentru șosea, modele <b>gravel</b> pentru drumuri mixte
-                și <b>mountain-bike</b> pentru traseele de munte.
-            </p>
-        </header>
+        <!--Etapa 4, task 5 - fragementare head, header, footer ejs -->
+        <!-- include header.ejs-->
+        <%- include("../fragmente/header.ejs") %>
         <main>
             <!--Etapa 2, task 2, layout responsive la nivel continut intreg, exclus header & footer --> 
             <div id="grid-pagina">
@@ -316,33 +236,8 @@
             </div><!--end div pentru Etapa 2, task 2, layout 8 -->
         </div> <!--End div pentru layout-ul mare, din etapa 2, task 2-->
         </main>
-        <footer>
-            <!--Etapa 1, task 13, c) link catre inceputul paginii "#"-ul actioneaza asa-->
-            <!-- eliminare implementare etapa 1, task 13 c) a href="#">Mergi sus</a>-->
-            
-            <!--Etapa 2, task 7, implementare link-top-->
-            <a href="#" id="link-top" title="Mergi la începutul paginii"><span id="sageata">&#129081;</span></a>
-            <!--Etapa 1, task 18, date de contact-->
-            <address>
-                Telefon: <a href="tel:+40700000000">0700 000 000</a><br>
-                E-mail: <a href="mailto:contact@bikemania.example">contact@bikemania.example</a><br>
-                Chat: <a href="https://wa.me/40700000000" target="_blank">Scrie-ne pe WhatsApp</a><br>
-                Adresă:
-                <a href="https://www.google.com/maps?q=Facultatea+de+Matematica+si+Informatica+Bucuresti" target="_blank">
-                    Strada Bicicliștilor nr. 10<br>
-                    Sector 1, București<br>
-                    România
-                </a>
-            </address>
-            <!--end task 18-->
-            <!--Etapa 1, task 19, copyright-->
-            <p>
-                <small>Copyright &copy; BikeMania. Pagină creată pe
-                <time datetime="2026-12-03">3 decembrie 2026</time>.</small>
-            </p>
-            <!--Etapa 3, task 2, banner si watermark-->
-            <p id="banner">Acesta este un proiect demonstrativ!</p>
-            <div id="watermark">C.N.</div>
-        </footer>
+        <!--Etapa 4, task 5 - fragementare head, header, footer ejs -->
+        <!-- include footer.ejs-->
+        <%- include("../fragmente/footer.ejs") %>
     </body>
 </html>
