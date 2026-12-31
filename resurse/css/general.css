@@ -159,3 +159,35 @@ tbody tr:nth-child(4) td:nth-child(even){ color:var(--cl-secundara); }
     text-shadow:0 0 4px var(--cl-text);
     border-left-color:var(--cl-highlight);
 }
+
+/*Etapa 2, task 7, link top */
+#link-top{
+    position:fixed;
+    bottom:1rem;
+    right:1rem;
+    display:block;
+    width:3rem;
+    height:3rem;
+    border:1px solid var(--cl-principala);
+    border-radius:2.5rem 2.5rem 0 0;                      /* rotunjit doar sus */
+    box-shadow:inset 0 0 0.8rem var(--cl-principala);     /* umbra interna */
+    background-color:var(--cl-fundal);
+    color:var(--cl-text);
+    text-decoration:none;
+    opacity:0.5;
+    transition:background-color 0.5s, opacity 0.5s;
+}
+#sageata{
+    display:flex;                  /* centrare orizontala si verticala */
+    justify-content:center;
+    align-items:center;
+    width:100%;
+    height:100%;
+    font-size:1.3rem;
+    transition:transform 0.5s;
+}
+#link-top:hover{
+    background-color:var(--cl-highlight);
+    opacity:1;
+}
+#link-top:hover #sageata{ transform:scale(1.4); }
