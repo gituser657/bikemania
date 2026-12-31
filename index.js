@@ -2,6 +2,8 @@
 Etapa 4, task 2, creare obiect server express
 */
 const express = require("express");
+//Etapa 4, task 6, folder static
+const path = require("path");
 const app = express();
 
 //Etapa 4, task 4 
@@ -13,6 +15,9 @@ console.log("Cale fisier:", __filename);
 console.log("Folder curent de lucru:", process.cwd()); //folder de unde e instantiat procesul "node" pentru index.js - poate fi oriunde pe server
 // end etapa 4, task 3
 
+
+//Etapa 4, task 6
+app.use("/resurse", express.static(path.join(__dirname, "resurse")));
 app.listen(8080);
 console.log("Serverul a pornit!");
 // end etapa 4, task 2
