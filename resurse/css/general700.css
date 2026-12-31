@@ -28,3 +28,10 @@ img, iframe{ width:100%; }
 /*Etapa 2, task 5 stilizare tabel */
 .container-tabel{ overflow-x:auto; }
 table{ min-width:700px; }
+
+
+/*Etapa 2, task 6, stilizare taburi */
+.container-iframe{
+    flex-direction:column;
+    align-items:flex-start;
+}

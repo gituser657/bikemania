@@ -119,3 +119,43 @@ tbody tr:nth-child(4) td:nth-child(even){ color:var(--cl-secundara); }
     color:var(--cl-fundal);
     border-width:5px;
 }
+
+
+
+/*Etapa 2, task 6, stilizare taburi */
+.container-iframe{
+    display:flex;
+    flex-direction:row-reverse;    /* taburile trec in dreapta */
+    justify-content:flex-end;      /* totul lipit la stanga */
+    align-items:flex-end;          /* taburile jos */
+}
+.container-iframe iframe{ border:5px solid var(--cl-principala); }
+
+.taburi-iframe{
+    display:flex;
+    flex-direction:column;
+    flex-shrink:0;                 /* taburile nu se ingusteaza */
+}
+.taburi-iframe a{
+    display:flex;                  /* centreaza textul */
+    justify-content:center;
+    align-items:center;
+    width:9rem;
+    height:3rem;
+    margin-top:-4px;               /* suprapunerea */
+    font-size:0.8rem;
+    font-weight:bold;
+    text-align:center;
+    text-decoration:none;
+    color:var(--cl-text);
+    background-color:var(--cl-border);
+    border-left:3px solid var(--cl-principala);
+    border-top-right-radius:2.5rem;
+    box-shadow:inset 0 0 0.6rem var(--cl-principala), inset 0 -3px 0 var(--cl-principala);
+    transition:color 0.7s, text-shadow 0.7s, border-color 0.7s;
+}
+.taburi-iframe a:hover{
+    color:var(--cl-fundal);
+    text-shadow:0 0 4px var(--cl-text);
+    border-left-color:var(--cl-highlight);
+}
