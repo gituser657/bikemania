@@ -1,0 +1,22 @@
+html{
+    font-size:16px;
+}
+body{
+    /* aici vin variabilele: culori, spatieri */
+    /*Etapa 2, task 1, schema cromatica*/
+     /* cele 5 culori din schema (triada) */
+    --cl-principala:#1F6F4A;   /* header, footer, butoane */
+    --cl-highlight:#EDD4AD;    /* oferte, hover */
+    --cl-accent:#CFADED;       /* detalii mici */
+    --cl-border:#70987F;       /* borduri */
+    --cl-secundara:#6E5B3F;    /* titluri, linkuri */
+
+    /* nuante din culoarea principala */
+    --cl-fundal:#F3F8F5;
+    --cl-text:#12261C;
+
+    background-color:var(--cl-fundal);
+    color:var(--cl-text);
+    margin:0;
+    min-width:330px;
+}
