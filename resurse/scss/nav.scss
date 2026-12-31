@@ -1,0 +1,129 @@
+/*Etapa 3, task 1, meniu */
+
+// valori repetitive
+$timp:0.5s;
+$inaltime-bara:0.5rem;
+
+// culori care depind de tema cromatica
+body{
+    --cl-meniu-fundal:var(--cl-text);
+    --cl-meniu-text:var(--cl-fundal);
+    --cl-meniu-hover:var(--cl-secundara);
+    --cl-meniu-bara:var(--cl-highlight);
+}
+
+// blocuri comune, refolosite cu @extend
+%lista{
+    list-style-type:none;
+    margin:0;
+    padding:0;
+    background-color:var(--cl-meniu-fundal);
+}
+%optiune{
+    display:block;
+    padding:0.7rem 1rem;
+    color:var(--cl-meniu-text);
+    font-weight:bold;
+    text-align:center;
+    text-decoration:none;
+    cursor:pointer;
+    transition:background-color $timp;
+}
+
+nav{ position:relative; }
+#hamburger, #ch-menu{ display:none; }
+
+/* ecran mare */
+ul.meniu{
+    @extend %lista;
+    display:flex;
+
+    > li{
+        position:relative;
+
+        > a, > div{
+            @extend %optiune;
+            position:relative;
+
+            // bara care coboara
+            &::before{
+                content:"";
+                position:absolute;
+                top:0;
+                left:0;
+                width:100%;
+                height:$inaltime-bara;
+                background-image:linear-gradient(var(--cl-meniu-fundal), var(--cl-meniu-bara), var(--cl-meniu-fundal));
+                opacity:0;
+                transition:top $timp, opacity $timp;
+            }
+            &:hover::before{
+                top:calc(100% - #{$inaltime-bara});
+                opacity:1;
+            }
+        }
+
+        // submeniu
+        ul{
+            @extend %lista;
+            position:absolute;
+            top:100%;
+            left:0;
+            z-index:3;
+            width:max-content;
+            min-width:100%;
+            transform:scale(0);
+            transition:transform $timp;
+
+            a{
+                @extend %optiune;
+                &:hover{ background-color:var(--cl-meniu-hover); }
+            }
+        }
+        &:hover ul{ transform:scale(1); }
+    }
+}
+
+/* ecran mediu: doar iconuri la optiunile principale */
+@media screen and (min-width:701px) and (max-width:1000px){
+    ul.meniu{
+        font-size:0.9rem;
+        .text-optiune{ display:none; }
+    }
+}
+
+/* ecran mic: hamburger menu */
+@media screen and (max-width:700px){
+    #hamburger{
+        display:inline-block;
+        font-size:1.5rem;
+        cursor:pointer;
+    }
+    ul.meniu{
+        display:block;
+        position:absolute;
+        top:100%;
+        left:0;
+        z-index:3;
+        width:100%;
+        clip-path:circle(0 at 0 0);
+        transition:clip-path $timp;
+
+        #acasa .text-optiune{ display:none; }
+
+        > li{
+            > a, > div{
+                &::before{ display:none; }
+                &:hover{ background-color:var(--cl-meniu-hover); }
+            }
+            ul{
+                display:none;
+                position:static;
+                transform:none;
+                width:auto;
+            }
+            &:hover ul{ display:block; }
+        }
+    }
+    #ch-menu:checked ~ ul.meniu{ clip-path:circle(150% at 0 0); }
+}
