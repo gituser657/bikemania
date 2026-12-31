@@ -49,7 +49,11 @@ img, figure, video, audio, iframe, #link-top,
 #grid-pagina>*{ break-inside:avoid; }
 
 /* 4. linkuri ca text normal */
-a, body header a, body footer a{ color:inherit; text-decoration:none; }
+/* anulare etapa 2, task 3 a, body header a, body footer a{ color:inherit; text-decoration:none; } */ 
+/* Etapa 4, task 22 stilizare link-uri */ 
+
+a, a:visited, body header a, body footer a{ color:inherit; text-decoration:none; }
+a[href^="http"]::before{ content:none; }
 
 /* 6. watermark pe fiecare pagina */
 #watermark{

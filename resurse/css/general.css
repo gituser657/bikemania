@@ -20,6 +20,11 @@ body{
     --cl-fundal:#F3F8F5;
     --cl-text:#12261C;
 
+    /*Etapa 4, task 22, stilizare link-uri */
+    --cl-link-vizitat:var(--cl-secundara);
+    --cl-simbol:var(--cl-principala);
+    /*end etapa 4, task 22*/
+
     background-color:var(--cl-fundal);
     color:var(--cl-text);
     margin:0;
@@ -107,6 +112,33 @@ video{
     text-shadow:2px 2px 4px black;
 }
 
+/*Etapa 4, task 22 stilizare linkuri */
+footer{      /* culori vizibile pe fundalul verde */
+    --cl-link-vizitat:var(--cl-highlight);
+    --cl-simbol:var(--cl-accent);
+}
+a:visited{ color:var(--cl-link-vizitat); }
+
+a[href^="http"]::before{
+    content:"\2BB3";
+    font-size:1.5em;
+}
+a[href^="http"]:hover::before{ color:var(--cl-simbol); }
+
+main a{
+    background-image:radial-gradient(var(--cl-accent) 0%, var(--cl-accent) 40%, transparent 80%, transparent 100%);
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:0 0;
+    transition:background-size 1s;
+}
+main a:hover{ background-size:100% 100%; }
+main a:active{
+    color:var(--cl-text);
+    border:1px solid var(--cl-text);
+}
+/*end etapa 4, task 22 stilizare link-uri */
+
 /*Etapa 2, task 5stilizare tabel */
 table{ border-collapse:collapse; border:6px double var(--cl-border); }
 caption{ caption-side:bottom; }
@@ -161,6 +193,7 @@ tbody tr:nth-child(4) td:nth-child(even){ color:var(--cl-secundara); }
     text-decoration:none;
     color:var(--cl-text);
     background-color:var(--cl-border);
+    background-image:none;
     border-left:3px solid var(--cl-principala);
     border-top-right-radius:2.5rem;
     box-shadow:inset 0 0 0.6rem var(--cl-principala), inset 0 -3px 0 var(--cl-principala);
