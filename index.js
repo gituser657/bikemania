@@ -25,10 +25,38 @@ app.get(["/", "/index", "/home"], function(req, res){
 //end task 8
 
 //Etapa 4, task 9 -- app.get() general 
-app.get("/*pagina", function(req, res){
+/* app.get("/*pagina", function(req, res){
     res.render("pagini" + req.url);
 });
 // end task 9
+*/ 
+
+//Etapa 4, task 10 - functie render pentru pagini inexistente
+app.get("/*pagina", function(req, res){
+    try{
+        res.render("pagini" + req.url, function(eroare, rezultatRandare){
+            if (eroare){
+                if (eroare.message.startsWith("Failed to lookup view")){
+                    res.status(404).send("Eroare 404");
+                }
+                else{
+                    res.send("Eroare generica");
+                }
+            }
+            else{
+                res.send(rezultatRandare);
+            }
+        });
+    }
+    catch (eroare){
+        if (eroare.message.startsWith("Cannot find module")){
+            res.status(404).send("Eroare 404");
+        }
+        else{
+            res.send("Eroare generica");
+        }
+    }
+});
 app.listen(8080);
 console.log("Serverul a pornit!");
 // end etapa 4, task 2
