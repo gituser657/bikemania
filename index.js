@@ -18,6 +18,10 @@ console.log("Folder curent de lucru:", process.cwd()); //folder de unde e instan
 
 //Etapa 4, task 6
 app.use("/resurse", express.static(path.join(__dirname, "resurse")));
+//Etapa 4, task 8 - vector de pagina de principala prin app.get() 
+app.get(["/", "/index", "/home"], function(req, res){
+    res.render("pagini/index");
+});
 app.listen(8080);
 console.log("Serverul a pornit!");
 // end etapa 4, task 2
