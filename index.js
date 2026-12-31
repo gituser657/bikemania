@@ -82,6 +82,11 @@ app.get("/*pagina", function(req, res){
         afisareEroare(res, 403);
         return;
     }
+    //Etapa 4, task 18 - mesaj eroare 400 Bad Request
+    if (path.extname(req.url) == ".ejs"){
+        afisareEroare(res, 400);
+        return;
+    }
     try{
         res.render("pagini" + req.url, function(eroare, rezultatRandare){
             if (eroare){
