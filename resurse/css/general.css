@@ -95,6 +95,18 @@ iframe{
     aspect-ratio:16/9;
 }
 
+/*Etapa 4, task 21 - task video - stilizari css */ 
+video{
+    width:60%;
+    min-width:250px;
+    max-width:700px;
+}
+::cue{
+    background:transparent;
+    color:white;
+    text-shadow:2px 2px 4px black;
+}
+
 /*Etapa 2, task 5stilizare tabel */
 table{ border-collapse:collapse; border:6px double var(--cl-border); }
 caption{ caption-side:bottom; }

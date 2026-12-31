@@ -23,7 +23,7 @@ body{
 /*Etapa 2, task 3, b) gap este deja pus la nivel de grid */
 
 /*Etapa 2, task design, e) elemente media */
-img, iframe{ width:100%; }
+img, iframe, video{ width:100%; }
 
 /*Etapa 2, task 5 stilizare tabel */
 .container-tabel{ overflow-x:auto; }
