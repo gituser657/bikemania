@@ -22,6 +22,13 @@ app.use("/resurse", express.static(path.join(__dirname, "resurse")));
 app.get(["/", "/index", "/home"], function(req, res){
     res.render("pagini/index");
 });
+//end task 8
+
+//Etapa 4, task 9 -- app.get() general 
+app.get("/*pagina", function(req, res){
+    res.render("pagini" + req.url);
+});
+// end task 9
 app.listen(8080);
 console.log("Serverul a pornit!");
 // end etapa 4, task 2
