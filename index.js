@@ -64,7 +64,7 @@ function afisareEroare(res, identificator, titlu, text, imagine){
 app.use("/resurse", express.static(path.join(__dirname, "resurse")));
 //Etapa 4, task 8 - vector de pagina de principala prin app.get() 
 app.get(["/", "/index", "/home"], function(req, res){
-    res.render("pagini/index");
+    res.render("pagini/index", {ip:req.ip}); //etapa 4, task 16, adaugare IP user
 });
 //end task 8
 
