@@ -1,5 +1,6 @@
 html{
-    font-size:16px;
+    font-size:18px;
+    transition:font-size 1s linear;
 }
 body{
     /* aici vin variabilele: culori, spatieri */
@@ -20,3 +21,37 @@ body{
     margin:0;
     min-width:330px;
 }
+
+/*Etapa 2, task 2, layout responsive*/
+
+*{ box-sizing:border-box; }
+
+#grid-pagina{
+    display:grid;
+    grid-template-columns: minmax(0,1fr) minmax(0,2fr) minmax(0,1fr);
+    grid-template-areas:"z1 z1 z1"
+                        "z3 z2 z4"
+                        "z5 z2 z4"
+                        "z5 z6 z7"
+                        "z8 z8 z8";
+    gap:2rem;
+}
+#prezentare{
+    grid-area:z1;
+    display:grid;
+    grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+    grid-template-areas:"mesaj imagine";
+    gap:1rem;
+    align-items:center;
+}
+#prezentare hgroup{ grid-area:mesaj; }
+#prezentare figure{ grid-area:imagine; margin:0; }
+#evenimente{ grid-area:z2; }
+#calendar{ grid-area:z3;}
+#anunturi{ grid-area:z4;}
+#utilizatori-online{ grid-area:z5;}
+#date-utilizator{ grid-area:z6;}
+#date-site{ grid-area:z7;}
+#diverse{ grid-area:z8;}
+
+img, iframe{ max-width:100%; }

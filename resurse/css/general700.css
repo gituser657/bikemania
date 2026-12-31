@@ -1,0 +1,14 @@
+html{ font-size:16px; }
+
+#grid-pagina{
+    grid-template-columns: minmax(0,1fr);
+    grid-template-areas:"z1" "z2" "z3" "z4" "z5" "z6" "z7" "z8";
+    gap:1rem;
+}
+
+*, *::before, *::after{ animation:none !important; }
+
+#prezentare{
+    grid-template-columns: minmax(0,1fr);
+    grid-template-areas:"mesaj" "imagine";
+}
