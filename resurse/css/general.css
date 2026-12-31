@@ -2,10 +2,14 @@ html{
     font-size:18px;
     transition:font-size 1s linear;
 }
+
+/* Etapa 2, task 3, font extern si Font Awesome */
+h1, h2, h3{ font-family:"Montserrat", sans-serif; }
+
 body{
     /* aici vin variabilele: culori, spatieri */
-    /*Etapa 2, task 1, schema cromatica*/
-     /* cele 5 culori din schema (triada) */
+    /* Etapa 2, task 1, schema cromatica*/
+    /* cele 5 culori din schema (triada) */
     --cl-principala:#1F6F4A;   /* header, footer, butoane */
     --cl-highlight:#EDD4AD;    /* oferte, hover */
     --cl-accent:#CFADED;       /* detalii mici */
