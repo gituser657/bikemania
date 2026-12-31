@@ -37,6 +37,29 @@ initErori();
 
 // end task 13
 
+//Etapa 4, task 14 - functie afisareEroare() 
+function afisareEroare(res, identificator, titlu, text, imagine){
+    let eroare = obGlobal.obErori.info_erori.find(function(elem){
+        return elem.identificator == identificator;
+    });
+
+    if (eroare){
+        if (eroare.status){
+            res.status(eroare.identificator);
+        }
+    }
+    else{
+        eroare = obGlobal.obErori.eroare_default;
+    }
+
+    res.render("pagini/eroare", {
+        titlu: titlu || eroare.titlu,
+        text: text || eroare.text,
+        imagine: imagine || eroare.imagine
+    });
+}
+//end task 14
+
 //Etapa 4, task 6
 app.use("/resurse", express.static(path.join(__dirname, "resurse")));
 //Etapa 4, task 8 - vector de pagina de principala prin app.get() 
@@ -58,10 +81,10 @@ app.get("/*pagina", function(req, res){
         res.render("pagini" + req.url, function(eroare, rezultatRandare){
             if (eroare){
                 if (eroare.message.startsWith("Failed to lookup view")){
-                    res.status(404).send("Eroare 404");
+                    afisareEroare(res, 404);
                 }
                 else{
-                    res.send("Eroare generica");
+                    afisareEroare(res);
                 }
             }
             else{
@@ -71,10 +94,10 @@ app.get("/*pagina", function(req, res){
     }
     catch (eroare){
         if (eroare.message.startsWith("Cannot find module")){
-            res.status(404).send("Eroare 404");
+            afisareEroare(res, 404);
         }
         else{
-            res.send("Eroare generica");
+            afisareEroare(res);
         }
     }
 });
